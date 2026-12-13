@@ -58,6 +58,16 @@ myday/
 ├── package-lock.json
 └── vite.config.js
 ```
+## 📸 Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Calendar
+![Calendar](screenshots/calendar.png)
+
+### Habit Tracker
+![Habits](screenshots/habits.png)
 
 ## 🚀 Getting Started
 
