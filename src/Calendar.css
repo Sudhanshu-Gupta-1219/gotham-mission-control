@@ -1,0 +1,182 @@
+
+.gotham-calendar {
+  margin-top: 30px;
+  padding: 30px;
+  background: rgba(9, 9, 11, 0.92);
+  border: 1px solid rgba(229, 9, 20, 0.25);
+  border-radius: 15px;
+  backdrop-filter: blur(15px);
+}
+
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.calendar-label {
+  color: #e50914;
+  font-family: Orbitron, sans-serif;
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+.calendar-header h2 {
+  color: white;
+  font-family: Orbitron, sans-serif;
+  font-size: 19px;
+  margin-top: 9px;
+}
+
+.calendar-controls {
+  display: flex;
+  gap: 10px;
+}
+
+.calendar-controls button {
+  background: #e50914;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  padding: 10px 17px;
+  font-size: 18px;
+}
+
+.calendar-controls button:hover {
+  background: #a90009;
+}
+
+.month-title {
+  color: white;
+  font-family: Orbitron, sans-serif;
+  font-size: 17px;
+  margin-bottom: 20px;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 7px;
+}
+
+.calendar-weekday {
+  text-align: center;
+  color: #e50914;
+  font-size: 11px;
+  font-weight: bold;
+  padding: 12px 0;
+}
+
+.calendar-day {
+  min-width: 0;
+  min-height: 75px;
+  background: rgba(255,255,255,0.045);
+  border: 1px solid rgba(255,255,255,0.08);
+  color: white;
+  border-radius: 8px;
+  padding: 9px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.calendar-day:not(.empty-day):hover {
+  border-color: #e50914;
+  background: rgba(229,9,20,0.13);
+}
+
+.calendar-day.today {
+  border: 1px solid #e50914;
+  box-shadow: inset 0 0 12px rgba(229,9,20,0.12);
+}
+
+.calendar-day.selected-day {
+  background: rgba(229,9,20,0.3);
+  border: 1px solid #ff2633;
+}
+
+.empty-day {
+  visibility: hidden;
+}
+
+.mission-count {
+  font-size: 9px;
+  color: #ff626a;
+  font-weight: bold;
+}
+
+.selected-missions {
+  margin-top: 30px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  padding-top: 22px;
+}
+
+.selected-missions h3 {
+  font-family: Orbitron, sans-serif;
+  color: white;
+  font-size: 14px;
+}
+
+.selected-date {
+  color: #e50914;
+  font-size: 12px;
+  margin: 12px 0;
+}
+
+.no-missions {
+  color: #888;
+  padding: 15px 0;
+  font-size: 13px;
+}
+
+.calendar-mission {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  margin-top: 10px;
+  background: rgba(255,255,255,0.045);
+  border-left: 3px solid #e50914;
+  border-radius: 5px;
+  color: white;
+  font-size: 13px;
+}
+
+.calendar-mission small {
+  color: #ff626a;
+  font-size: 9px;
+  white-space: nowrap;
+}
+
+.mission-done {
+  text-decoration: line-through;
+  color: #888;
+}
+
+@media (max-width: 600px) {
+  .gotham-calendar {
+    padding: 15px;
+  }
+
+  .calendar-day {
+    min-height: 53px;
+    padding: 5px;
+    font-size: 11px;
+  }
+
+  .calendar-grid {
+    gap: 3px;
+  }
+
+  .calendar-weekday {
+    font-size: 9px;
+  }
+
+  .mission-count {
+    font-size: 8px;
+  }
+}
