@@ -61,13 +61,13 @@ myday/
 ## 📸 Screenshots
 
 ### Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](screenshots/Dashboard.png)
 
 ### Calendar
-![Calendar](screenshots/calendar.png)
+![Calendar](screenshots/Calendar.png)
 
 ### Habit Tracker
-![Habits](screenshots/habits.png)
+![Habits](screenshots/My_Mission.png)
 
 ## 🚀 Getting Started
 
